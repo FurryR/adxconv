@@ -1,0 +1,28 @@
+{
+  "name": "adxconv",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.6",
+    "@types/node": "^22",
+    "tsup": "^8",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "fast-xml-parser": "^5.9.3",
+    "hca-decoder": "^1.6.0",
+    "jszip": "^3.10.1",
+    "lamejs": "^1.2.1",
+    "lz4js": "^0.2.0",
+    "lzma": "2.3.2",
+    "sharp": "^0.35.3",
+    "texture2ddecoder-wasm": "^1.2.2"
+  }
+}
